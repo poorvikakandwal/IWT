@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Animations & Transforms</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; flex-direction: column; align-items: center; padding: 40px; background: #0f172a; color: white; }
+
+        /* Interactive Transform Card */
+        .animated-card {
+            width: 300px;
+            padding: 25px;
+            background: #1e293b;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+        .animated-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(56, 189, 248, 0.25);
+            border-color: #38bdf8;
+        }
+
+        /* Pulsing Keyframe Radar Badge */
+        .pulse-badge {
+            width: 50px;
+            height: 50px;
+            background: #ef4444;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            animation: pulse-ring 1.8s infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { transform: scale(1.1); box-shadow: 0 0 0 18px rgba(239, 68, 68, 0); }
+            100% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="pulse-badge"></div>
+    <div class="animated-card">
+        <h3>Interactive Card Component</h3>
+        <p style="color: #94a3b8; font-size: 14px; margin-top: 10px;">Hover over this element to observe hardware-accelerated 2D translation and smooth drop-shadow expansion.</p>
+    </div>
+</body>
+</html>
