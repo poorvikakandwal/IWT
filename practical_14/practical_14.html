@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Canteen Menu Catalogue</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f4f6f8; padding: 20px; }
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: stretch;
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .menu-item {
+            flex: 1 1 calc(30% - 20px);
+            min-width: 260px;
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .price-row { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center; margin-bottom: 25px;">Chitkara Food Square - Express Menu</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+            <div>
+                <h3>Paneer Tikka Roll</h3>
+                <p>Spicy grilled cottage cheese wrapped in fresh wheat flatbread.</p>
+            </div>
+            <div class="price-row">
+                <strong style="color: #d32f2f;">₹120</strong>
+                <button>Order</button>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div>
+                <h3>Farmhouse Veggie Pizza</h3>
+                <p>Crispy crust loaded with bell peppers, olives, corn, and mozzarella.</p>
+            </div>
+            <div class="price-row">
+                <strong style="color: #d32f2f;">₹220</strong>
+                <button>Order</button>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div>
+                <h3>Cold Brew Coffee</h3>
+                <p>Artisanal slow-steeped chilled espresso served with sweet cream.</p>
+            </div>
+            <div class="price-row">
+                <strong style="color: #d32f2f;">₹80</strong>
+                <button>Order</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
