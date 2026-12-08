@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 5 Grid & Utilities</title>
+    <!-- Bootstrap 5.3.3 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <!-- Full-width header banner using .container-fluid -->
+    <div class="container-fluid bg-primary text-white py-4 text-center">
+        <h1 class="fw-bold">Chitkara Engineering Core Portal</h1>
+        <p class="lead mb-0">Responsive UI Built with Bootstrap 5 12-Column Grid</p>
+    </div>
+
+    <!-- Main Grid Layout inside .container -->
+    <div class="container mt-5">
+        <div class="row g-4">
+            <!-- Column 1: spans 12 cols on mobile, 4 on desktop -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="p-4 bg-white border rounded shadow-sm text-center">
+                    <h4 class="text-primary">Curriculum</h4>
+                    <p class="text-muted">Rigorous OBE curriculum aligned with industry software standards.</p>
+                    <button class="btn btn-outline-primary btn-sm">Explore</button>
+                </div>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="p-4 bg-white border rounded shadow-sm text-center">
+                    <h4 class="text-success">Laboratories</h4>
+                    <p class="text-muted">Hands-on computing terminals equipped with modern compilers & IDEs.</p>
+                    <button class="btn btn-outline-success btn-sm">View Labs</button>
+                </div>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="p-4 bg-white border rounded shadow-sm text-center">
+                    <h4 class="text-danger">Placement Cell</h4>
+                    <p class="text-muted">Over 500+ recruitment partners visiting annually for on-campus drives.</p>
+                    <button class="btn btn-outline-danger btn-sm">Statistics</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
