@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible University Portal</title>
+    <style>
+        :focus-visible { outline: 3px solid #ff9800; outline-offset: 2px; }
+        .skip-link { position: absolute; top: -40px; left: 0; background: #000; color: #fff; padding: 8px; z-index: 100; text-decoration: none; }
+        .skip-link:focus { top: 0; }
+    </style>
+</head>
+<body>
+    <!-- Skip to content for keyboard/screen-reader users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <img src="logo.jpg" alt="Chitkara University Official Red Architectural Logo" width="180">
+        <nav aria-label="Main University Navigation">
+            <ul>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#admissions">Admissions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <h1>Accessible Grievance Registration</h1>
+        <form aria-labelledby="form-heading">
+            <p>
+                <label for="student-uid">Student UID <span aria-hidden="true">*</span>:</label>
+                <input type="text" id="student-uid" name="student-uid" aria-required="true" required>
+            </p>
+            <p>
+                <label for="grievance">Description of Concern:</label>
+                <textarea id="grievance" name="grievance" aria-describedby="desc-hint"></textarea>
+                <span id="desc-hint" style="display:block; font-size: 12px; color: #555;">Max 250 characters.</span>
+            </p>
+            <button type="submit" aria-label="Submit Grievance Complaint">Register</button>
+        </form>
+    </main>
+</body>
+</html>
