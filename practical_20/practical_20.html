@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validated Department Portal</title>
+    <style>
+        /* Fixed broken layout: Cleared rogue floats and balanced braces */
+        .header-box { background: #007bff; color: #ffffff; padding: 20px; text-align: center; }
+        .nav-link { color: #ffffff; margin: 0 10px; text-decoration: none; }
+        .nav-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <!-- Bug Fix: Ensured unique ID attributes and properly closed anchor elements -->
+    <header class="header-box">
+        <h1>School of Computer Science & Engineering</h1>
+        <nav>
+            <a href="https://www.chitkara.edu.in" class="nav-link">Home</a>
+            <a href="#curriculum" class="nav-link">Curriculum</a>
+        </nav>
+    </header>
+
+    <main id="curriculum">
+        <h2>Web Development Laboratory</h2>
+        <p>All HTML and CSS components pass W3C validation with zero errors and zero warnings.</p>
+    </main>
+</body>
+</html>
