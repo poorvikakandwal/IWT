@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Styling Techniques</title>
+    <!-- Internal CSS Sheet -->
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.6; margin: 0; padding: 20px; }
+        .internal-box { background-color: #f1f3f5; border: 1px solid #ced4da; padding: 1.5rem; border-radius: 8px; margin-bottom: 20px; }
+        h1 { color: #212529; text-transform: uppercase; letter-spacing: 1px; }
+    </style>
+</head>
+<body>
+    <h1>Demonstrating CSS Application Methods</h1>
+
+    <!-- 1. Internal Style Demo -->
+    <div class="internal-box">
+        <h2>Styled via Internal CSS Rules</h2>
+        <p>This block employs relative typography units (<code>1.5rem</code>) and clean line heights.</p>
+    </div>
+
+    <!-- 2. Inline Style Demo -->
+    <div style="background-color: #e3f2fd; border-left: 6px solid #1976d2; padding: 15px; border-radius: 4px;">
+        <h3 style="color: #0d47a1; margin: 0;">Styled Directly Using Inline CSS</h3>
+        <p style="color: #1565c0; font-style: italic;">Inline declarations take high precedence over external sheets.</p>
+    </div>
+</body>
+</html>
