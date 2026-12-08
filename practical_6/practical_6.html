@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+    <h2>Chitkara University - Student Admission Portal</h2>
+    <form action="/submit_registration" method="POST">
+        <fieldset>
+            <legend>Personal & Academic Details</legend>
+
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter student full name">
+            </p>
+
+            <p>
+                <label for="email">Institutional Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="rollno@chitkara.edu.in">
+            </p>
+
+            <p>
+                <label for="password">Create Password:</label><br>
+                <input type="password" id="password" name="password">
+            </p>
+
+            <p>
+                Gender:<br>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </p>
+
+            <p>
+                <label for="department">Select Engineering Branch:</label><br>
+                <select id="department" name="department">
+                    <option value="">-- Choose Branch --</option>
+                    <option value="cse">Computer Science & Engineering</option>
+                    <option value="ai">CSE (Artificial Intelligence)</option>
+                    <option value="ece">Electronics & Communication</option>
+                </select>
+            </p>
+
+            <p>
+                Co-Curricular Interests:<br>
+                <input type="checkbox" id="coding" name="interests" value="coding">
+                <label for="coding">Competitive Programming</label>
+                <input type="checkbox" id="robotics" name="interests" value="robotics">
+                <label for="robotics">Robotics & IoT</label>
+            </p>
+
+            <p>
+                <label for="address">Permanent Residential Address:</label><br>
+                <textarea id="address" name="address" rows="3" cols="40"></textarea>
+            </p>
+
+            <p>
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Clear Form</button>
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>
