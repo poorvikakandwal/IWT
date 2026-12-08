@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Times - Responsive News Portal</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Georgia, serif; line-height: 1.5; padding: 15px; }
+        header { text-align: center; border-bottom: 3px double #212529; padding-bottom: 15px; margin-bottom: 20px; }
+        h1 { font-size: 6vw; font-weight: bold; }
+        
+        .news-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+
+        /* Tablet Breakpoint (min-width: 768px) */
+        @media (min-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .news-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        /* Desktop Breakpoint (min-width: 1024px) */
+        @media (min-width: 1024px) {
+            .news-grid { grid-template-columns: 2fr 1fr 1fr; }
+        }
+
+        .article-card { background: #fdfdfd; border: 1px solid #e9ecef; padding: 15px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CHITKARA TIMES</h1>
+        <p>The University Daily Journal of Technology and Science</p>
+    </header>
+
+    <div class="news-grid">
+        <article class="article-card" style="background: #f8f9fa;">
+            <h2>Lead Story: Research Scholars Win Global Cyber Challenge</h2>
+            <p>Students from the Department of Computer Science secured top honours in the international ethical hacking symposium.</p>
+        </article>
+        <article class="article-card">
+            <h3>AI Incubation Lab Inaugurated</h3>
+            <p>New enterprise-grade GPU computing cluster installed for student deep-learning projects.</p>
+        </article>
+        <article class="article-card">
+            <h3>Campus Sports Meet 2026</h3>
+            <p>Annual athletic games commence next Monday across university sports complexes.</p>
+        </article>
+    </div>
+</body>
+</html>
