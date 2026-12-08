@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Specificity & Selectors Demo</title>
+    <style>
+        /* Element Selector (Specificity: 0,0,0,1) */
+        p { color: #495057; font-size: 15px; }
+
+        /* Class Selector (Specificity: 0,0,1,0) */
+        .scholarship { color: #2b8a3e; font-weight: bold; }
+
+        /* ID Selector (Specificity: 0,1,0,0) - Overrides Class */
+        #lead-student { color: #d6336c; font-size: 18px; }
+
+        /* Attribute Selector */
+        a[target="_blank"] { color: #e67700; text-decoration: underline; }
+
+        /* Child Combinator */
+        ul.skill-list > li { list-style-type: square; color: #1c7ed6; }
+    </style>
+</head>
+<body>
+    <div id="profile-container">
+        <h2>Student Academic Record</h2>
+        <!-- Specificity clash: Element vs Class vs ID -->
+        <p id="lead-student" class="scholarship">
+            Poorvika Kandwal (Dean's List Merit Scholar)
+        </p>
+
+        <ul class="skill-list">
+            <li>HTML5 Semantic Standards</li>
+            <li>CSS3 Specificity Rules</li>
+            <li>Full-Stack Development</li>
+        </ul>
+
+        <p>Official Repository: <a href="https://github.com" target="_blank">View GitHub Profile</a></p>
+    </div>
+</body>
+</html>
