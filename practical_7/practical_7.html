@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Validated Student Admission Form</title>
+</head>
+<body>
+    <h2>Strict Client-Validated Form</h2>
+    <form action="/validate_data" method="POST">
+        <p>
+            <label for="rollno">University Roll Number (e.g., 2610990001):</label><br>
+            <input type="text" id="rollno" name="rollno" required pattern="[0-9]{10}" title="Must be exactly 10 numerical digits.">
+        </p>
+
+        <p>
+            <label for="phone">Mobile Number (Indian 10-digit format):</label><br>
+            <input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}" title="Must start with 6-9 and contain 10 digits.">
+        </p>
+
+        <p>
+            <label for="cgpa">Previous Qualifying Examination Score (Percentage %):</label><br>
+            <input type="number" id="cgpa" name="cgpa" required min="50" max="100" step="0.1">
+        </p>
+
+        <p>
+            <label for="dob">Date of Birth (Eligible years 2004 - 2008):</label><br>
+            <input type="date" id="dob" name="dob" required min="2004-01-01" max="2008-12-31">
+        </p>
+
+        <button type="submit">Verify & Submit</button>
+    </form>
+</body>
+</html>
