@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Pseudo-Classes & Pseudo-Elements</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 40px; }
+        
+        /* Functional pseudo-elements */
+        .quote-box {
+            position: relative;
+            padding: 20px 40px;
+            background: #f8f9fa;
+            border-left: 4px solid #007bff;
+            font-style: italic;
+        }
+        .quote-box::before { content: "“"; font-size: 50px; color: #007bff; position: absolute; left: 10px; top: -10px; }
+        .quote-box::after { content: "”"; font-size: 50px; color: #007bff; position: absolute; right: 10px; bottom: -30px; }
+
+        /* Pseudo-classes on lists */
+        ul.custom-list li { padding: 8px; margin: 4px 0; border-radius: 4px; }
+        ul.custom-list li:nth-child(odd) { background: #e9ecef; }
+        ul.custom-list li:hover { background: #007bff; color: white; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Styling Without Altering HTML Markup</h2>
+
+    <div class="quote-box">
+        Engineering is not merely about knowing and understanding, but rather about applying knowledge to solve real-world problems.
+    </div>
+
+    <h3 style="margin-top: 40px;">Zebra Striped List with Dynamic Hover</h3>
+    <ul class="custom-list">
+        <li>Data Structures & Algorithms</li>
+        <li>Computer Networks & Protocols</li>
+        <li>Web Systems & Architecture</li>
+        <li>Database Management Systems</li>
+    </ul>
+</body>
+</html>
