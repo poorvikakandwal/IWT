@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Card Box Model</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; background: #f8f9fa; padding: 40px; display: flex; justify-content: center; }
+        .product-card {
+            width: 320px;
+            background: #ffffff;
+            border: 2px solid #dee2e6;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        .product-card img { width: 100%; border-radius: 8px; margin-bottom: 15px; }
+        .badge { background: #e7f5ff; color: #1971c2; padding: 4px 10px; font-size: 12px; border-radius: 20px; display: inline-block; margin-bottom: 10px; }
+        .price { font-size: 22px; font-weight: bold; color: #2b8a3e; margin: 12px 0; }
+        .btn-buy { width: 100%; padding: 10px; background: #007bff; color: white; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="product-card">
+        <span class="badge">Web Dev Toolkit</span>
+        <img src="logo.jpg” alt=”Tool Package”>
+        <h3>Front-End Pro Bundle</h3>
+        <p style=”color: #6c757d; font-size: 14px; margin: 8px 0;”>Complete guide to HTML5, CSS3, Flexbox, and Bootstrap 5.</p>
+        <div class=”price”>₹1,499</div>
+        <button class=”btn-buy”>Enroll Now</button>
+    </div>
+</body>
+</html>
