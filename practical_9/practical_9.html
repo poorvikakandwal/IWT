@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chitkara Student Portal Interface</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; background: #eaedf2; color: #333; }
+        .navbar { background: #d32f2f; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; color: white; }
+        .navbar a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+        .container { max-width: 900px; margin: 40px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+        .btn-primary { background: #d32f2f; color: white; border: none; padding: 12px 24px; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        .btn-primary:hover { background: #b71c1c; }
+        .alert-success { background: #e8f5e9; border-left: 5px solid #2e7d32; color: #1b5e20; padding: 15px; margin-bottom: 20px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div style="font-size: 20px; font-weight: bold;">Chalkpad Student Portal</div>
+        <nav>
+            <a href="#">Dashboard</a>
+            <a href="#">Attendance</a>
+            <a href="#">Fee Status</a>
+            <a href="#">Support</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="alert-success">
+            <strong>System Notification:</strong> Your examination admission ticket for CAT-1 has been generated successfully.
+        </div>
+        <h2>Course Feedback Form</h2>
+        <p>Please share your evaluation for <strong>26CSE0106 - Introduction to Web Technologies</strong>.</p>
+        <form>
+            <label for="comments">Observations and Faculty Feedback:</label><br><br>
+            <textarea id="comments" rows="4" style="width: 100%; border: 1px solid #ccc; border-radius: 4px; padding: 10px;"></textarea><br><br>
+            <button type="button" class="btn-primary" onclick="alert('Feedback registered securely!')">Submit Appraisal</button>
+        </form>
+    </main>
+</body>
+</html>
