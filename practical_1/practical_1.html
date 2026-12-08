@@ -1,0 +1,27 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTTP Client-Server Demonstration</title>
+</head>
+<body>
+  <h1>Client-Server Communication Inspection</h1>
+  <p>Trigger an asynchronous HTTP GET request and observe details in DevTools Network tab:</p>
+  <button id="fetchBtn">Fetch Remote Data</button>
+  <pre id="output">Waiting for request...</pre>
+
+  <script>
+    document.getElementById('fetchBtn').addEventListener('click', () => {
+      fetch('https://jsonplaceholder.typicode.com/posts/1')
+        .then(response => {
+          console.log("Response Status:", response.status);
+          return response.json();
+        })
+        .then(data => {
+          document.getElementById('output').textContent = JSON.stringify(data, null, 2);
+        })
+        .catch(err => console.error("Network error:", err));
+    });
+  </script>
+</body>
+</html>
